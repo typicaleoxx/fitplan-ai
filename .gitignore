@@ -1,3 +1,26 @@
+
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# Env files
+.env
+.env.*
+backend/.env
+frontend/.env.local
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
 # Logs
 logs
 *.log
@@ -67,6 +90,7 @@ web_modules/
 
 # dotenv environment variable files
 .env
+.venv
 .env.*
 !.env.example
 
